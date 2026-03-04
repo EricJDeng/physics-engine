@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Water Droplet Wave Physics Engine</title>
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #050d1a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      gap: 14px;
+      user-select: none;
+    }
+
+    h1 {
+      color: #5be;
+      font: bold 14px 'Courier New', monospace;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    #canvas {
+      border-radius: 6px;
+      box-shadow: 0 0 50px #0af5;
+      cursor: crosshair;
+      touch-action: none;
+    }
+
+    #controls {
+      color: #4a8ab0;
+      font: 12px 'Courier New', monospace;
+      text-align: center;
+      line-height: 2.2;
+    }
+
+    #controls kbd {
+      background: #0a2540;
+      border: 1px solid #1a4060;
+      border-radius: 3px;
+      padding: 1px 6px;
+      color: #7cf;
+      font-family: inherit;
+    }
+
+    #stats {
+      color: #2a6080;
+      font: 11px 'Courier New', monospace;
+      min-height: 1em;
+    }
+  </style>
+</head>
+<body>
+  <h1>Water Droplet Wave Physics Engine</h1>
+
+  <canvas id="canvas"></canvas>
+
+  <div id="controls">
+    <kbd>Click</kbd> / <kbd>Drag</kbd> drop water &nbsp;&nbsp;
+    <kbd>Space</kbd> random drop &nbsp;&nbsp;
+    <kbd>A</kbd> toggle auto-rain<br>
+    <kbd>↑</kbd> / <kbd>↓</kbd> wave speed &nbsp;&nbsp;
+    <kbd>R</kbd> reset
+  </div>
+
+  <div id="stats"></div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
