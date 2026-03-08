@@ -80,8 +80,9 @@ export class WaveRenderer {
         const specDot = Math.max(0, nnx * hx + nny * hy + nnz * hz);
         const spec    = Math.pow(specDot, specularPow) * 0.85;
 
-        // Height → base colour
-        const t = Math.max(-1, Math.min(1, h * 0.012));
+        // Height → base colour (scale chosen so single-droplet peaks land at ~t=0.4,
+        // leaving visible headroom for constructive interference to reach t≈0.9)
+        const t = Math.max(-1, Math.min(1, h * 0.006));
         let br, bg, bb;
         if (t >= 0) {
           // Crest: deep blue → cyan → near-white
